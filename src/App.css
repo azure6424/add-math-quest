@@ -1,0 +1,19 @@
+@keyframes sparkle {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  50% { transform: translateY(-25px) scale(1.4); opacity: 0.7; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.firework {
+  display: inline-block;
+  margin-left: 6px;
+  animation: sparkle 1.2s infinite;
+}
+
+.firework.delay1 {
+  animation-delay: 0.4s;
+}
+
+.firework.delay2 {
+  animation-delay: 0.8s;
+}
